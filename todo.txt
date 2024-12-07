@@ -1,0 +1,2 @@
+coyote
+flipping hitbox (custom class)

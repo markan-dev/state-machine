@@ -1,0 +1,87 @@
+[gd_scene load_steps=15 format=3 uid="uid://b1yoyimiiquxl"]
+
+[ext_resource type="Script" path="res://src/game/player/player.gd" id="1_cvyty"]
+[ext_resource type="Texture2D" uid="uid://b82j65xlpnj3p" path="res://assets/img/player/player.png" id="2_ne34o"]
+[ext_resource type="Script" path="res://src/game/player/config/config.gd" id="2_qcjxg"]
+[ext_resource type="Script" path="res://src/game/player/controls/controls.gd" id="3_fm7ar"]
+
+[sub_resource type="Resource" id="Resource_x6rv0"]
+script = ExtResource("2_qcjxg")
+move_speed = 1600.0
+move_acceleration = 0.2
+jump_speed = 1400.0
+flying_speed = 300.0
+max_jump_time = 0.2
+direction = 1
+weapon_id = 0
+
+[sub_resource type="InputEventKey" id="InputEventKey_31pnb"]
+device = -1
+keycode = 4194322
+
+[sub_resource type="InputEventKey" id="InputEventKey_he6j6"]
+device = -1
+keycode = 4194320
+
+[sub_resource type="InputEventKey" id="InputEventKey_10t4d"]
+device = -1
+keycode = 80
+unicode = 112
+
+[sub_resource type="InputEventKey" id="InputEventKey_va0iv"]
+device = -1
+keycode = 4194320
+
+[sub_resource type="InputEventKey" id="InputEventKey_o28sj"]
+device = -1
+keycode = 4194319
+
+[sub_resource type="InputEventKey" id="InputEventKey_2lxhi"]
+device = -1
+keycode = 4194321
+
+[sub_resource type="InputEventKey" id="InputEventKey_j4u0t"]
+device = -1
+keycode = 79
+unicode = 111
+
+[sub_resource type="Resource" id="Resource_11pbx"]
+script = ExtResource("3_fm7ar")
+move_left = SubResource("InputEventKey_o28sj")
+move_right = SubResource("InputEventKey_2lxhi")
+jump = SubResource("InputEventKey_va0iv")
+fly = SubResource("InputEventKey_he6j6")
+fall = SubResource("InputEventKey_31pnb")
+grab = SubResource("InputEventKey_10t4d")
+use = SubResource("InputEventKey_j4u0t")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7h2o2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ne34o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("animated_sprite", "jump_timer")]
+slide_on_ceiling = false
+floor_block_on_wall = false
+script = ExtResource("1_cvyty")
+config = SubResource("Resource_x6rv0")
+controls = SubResource("Resource_11pbx")
+animated_sprite = NodePath("AnimatedSprite2D")
+jump_timer = NodePath("Timer")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+scale = Vector2(0.99, 0.99)
+polygon = PackedVector2Array(-48, -33, -47, -37, -45, -41, -41, -45, -37, -47, -33, -48, 33, -48, 37, -47, 41, -45, 45, -41, 47, -37, 48, -33, 48, 33, 47, 37, 45, 41, 41, 45, 37, 47, 33, 48, -33, 48, -37, 47, -41, 45, -45, 41, -47, 37, -48, 33)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_7h2o2")
+autoplay = "default"
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
