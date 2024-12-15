@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="the_agent"
-run/main_scene="res://src/game/level/level.tscn"
-config/features=PackedStringArray("4.3", "GL Compatibility")
+run/main_scene="res://src/Game/Levels/TestLevel.tscn"
+config/features=PackedStringArray("4.3", "C#", "GL Compatibility")
 
 [debug]
 
@@ -26,6 +26,10 @@ gdscript/warnings/unsafe_call_argument=1
 [display]
 
 window/size/initial_position_type=4
+
+[dotnet]
+
+project/assembly_name="the_agent"
 
 [physics]
 

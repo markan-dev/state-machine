@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://ctw6mbg4uwk6y"]
+
+[ext_resource type="Script" path="res://src/Game/Weapon/Gun/Pistol/Pistol.cs" id="1_nxqs0"]
+[ext_resource type="Texture2D" uid="uid://detu72pn7yk4y" path="res://assets/img/weapon/gun/pistol.png" id="2_fa66v"]
+[ext_resource type="Script" path="res://src/Game/Weapon/Resources/WeaponConfig.cs" id="2_tvpdu"]
+
+[sub_resource type="Resource" id="Resource_fn6cw"]
+script = ExtResource("2_tvpdu")
+Direction = 0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aqtvp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_fa66v")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Pistol" type="RigidBody2D" node_paths=PackedStringArray("Hitbox", "AnimatedSprite")]
+script = ExtResource("1_nxqs0")
+Config = SubResource("Resource_fn6cw")
+Hitbox = NodePath("CollisionPolygon2D")
+AnimatedSprite = NodePath("AnimatedSprite2D")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-11, -7, 53, -7, 53, 6, 10, 6, 10, 31, -11, 31)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_aqtvp")
+autoplay = "default"
