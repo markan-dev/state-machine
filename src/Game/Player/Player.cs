@@ -70,7 +70,8 @@ namespace Game
 
         public bool IsMoving()
         {
-            return Controls.MoveLeft.IsPressed() || Controls.MoveRight.IsPressed();
+            return Controls.MoveLeft.IsPressed()
+                || Controls.MoveRight.IsPressed();
         }
 
         public bool IsJumping()
