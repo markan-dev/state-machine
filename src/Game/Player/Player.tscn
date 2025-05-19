@@ -1,9 +1,9 @@
 [gd_scene load_steps=15 format=3 uid="uid://btxlcni3263hp"]
 
-[ext_resource type="Script" path="res://src/Game/Player/Player.cs" id="1_r880a"]
-[ext_resource type="Script" path="res://src/Game/Player/Resources/PlayerConfig.cs" id="2_icswh"]
+[ext_resource type="Script" uid="uid://c1khqyksjpx2r" path="res://src/Game/Player/Player.cs" id="1_r880a"]
+[ext_resource type="Script" uid="uid://upkk3mhbtgnn" path="res://src/Game/Player/Resources/PlayerConfig.cs" id="2_icswh"]
 [ext_resource type="Texture2D" uid="uid://b82j65xlpnj3p" path="res://assets/img/player/player.png" id="2_ne34o"]
-[ext_resource type="Script" path="res://src/Game/Player/Resources/PlayerControls.cs" id="3_weiwv"]
+[ext_resource type="Script" uid="uid://d0ltudd5k223d" path="res://src/Game/Player/Resources/PlayerControls.cs" id="3_weiwv"]
 
 [sub_resource type="Resource" id="Resource_6wfov"]
 script = ExtResource("2_icswh")

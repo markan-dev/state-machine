@@ -1,8 +1,8 @@
 [gd_scene load_steps=6 format=3 uid="uid://ctw6mbg4uwk6y"]
 
-[ext_resource type="Script" path="res://src/Game/Weapon/Gun/Pistol/Pistol.cs" id="1_nxqs0"]
+[ext_resource type="Script" uid="uid://cihsr13htc6ww" path="res://src/Game/Weapon/Gun/Pistol/Pistol.cs" id="1_nxqs0"]
 [ext_resource type="Texture2D" uid="uid://detu72pn7yk4y" path="res://assets/img/weapon/gun/pistol.png" id="2_fa66v"]
-[ext_resource type="Script" path="res://src/Game/Weapon/Resources/WeaponConfig.cs" id="2_tvpdu"]
+[ext_resource type="Script" uid="uid://c7t358gs84m0w" path="res://src/Game/Weapon/Resources/WeaponConfig.cs" id="2_tvpdu"]
 
 [sub_resource type="Resource" id="Resource_fn6cw"]
 script = ExtResource("2_tvpdu")
