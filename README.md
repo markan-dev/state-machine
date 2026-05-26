@@ -1,10 +1,13 @@
 [Godot Engine]: https://godotengine.org/download/
 
-# StateMachine
+# State Machine
 
 ## Overview
 
-**StateMachine** is a simple character movement system written in `C#` in the `Godot Engine`.
+![showcase](examples/showcase.png)
+
+**State Machine** is a simple character movement system written in `C#` in the
+`Godot Engine`.
 
 It uses a `state machine` to separate the `state logic`.
 
@@ -63,8 +66,6 @@ public partial class PlayerStateFalling : StateBase
 }
 ```
 
-![showcase](examples/showcase.png)
-
 ## Prerequisites
 
 - [Godot Engine]
@@ -79,4 +80,5 @@ public partial class PlayerStateFalling : StateBase
 
 ## License
 
-This project is licensed under the `MIT` License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the `MIT` License. See the [LICENSE](LICENSE)
+file for details.
