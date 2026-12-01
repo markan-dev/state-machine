@@ -1,10 +1,8 @@
-[Godot Engine]: https://godotengine.org/download/
-
 # State Machine
 
-## Overview
-
 ![showcase](examples/showcase.png)
+
+## Overview
 
 **State Machine** is a simple character movement system written in `C#` in the
 `Godot Engine`.
@@ -68,11 +66,11 @@ public partial class PlayerStateFalling : StateBase
 
 ## Prerequisites
 
-- [Godot Engine]
+- [Godot Engine](https://godotengine.org/download/)
 
 ## Running
 
-1. Open the [Godot Engine].
+1. Open the Godot Engine.
 
 1. Import the [project.godot](project.godot) file.
 
